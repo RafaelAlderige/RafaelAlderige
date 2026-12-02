@@ -1,47 +1,80 @@
+<h1 align="center">Rafael Alderige</h1>
+<p align="center"><strong>Computer Science · UNIFEOB</strong></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### About Me
+
+I study Computer Science at UNIFEOB. I like designing the classes that represent a business and the database tables that connect them. In Power BI, I use that same data to understand how the business is doing.
+
+</td>
+<td width="50%" valign="top">
+
+### Currently Learning
+
+- Object-oriented programming in Dart
+- Relational and NoSQL data modeling
+- Business intelligence with Power BI
+
+</td>
+</tr>
+</table>
+
+## Main Stack
+
+<h3 align="center">Programming</h3>
 <p align="center">
-  <img width="100%" src="./profile-banner.svg" alt="Rafael — Computer Science at UNIFEOB. Software development, data modeling, and BI.">
+  <img width="56" height="56" alt="Dart" title="Dart" src="./technology-stack.svg#dart">
+  &ensp;
+  <img width="56" height="56" alt="Object-oriented programming" title="Object-oriented programming" src="./technology-stack.svg#oop">
+  <br>
+  <sub>Dart · Object-oriented programming</sub>
 </p>
 
-## About
+<h3 align="center">Data Modeling</h3>
+<p align="center">
+  <img width="56" height="56" alt="SQL" title="SQL" src="./technology-stack.svg#sql">
+  &ensp;
+  <img width="56" height="56" alt="NoSQL" title="NoSQL" src="./technology-stack.svg#nosql">
+  &ensp;
+  <img width="56" height="56" alt="MySQL Workbench" title="MySQL Workbench" src="./technology-stack.svg#mysql">
+  &ensp;
+  <img width="56" height="56" alt="Firebase" title="Firebase" src="./technology-stack.svg#firebase">
+  &ensp;
+  <img width="56" height="56" alt="MongoDB" title="MongoDB" src="./technology-stack.svg#mongodb">
+  <br>
+  <sub>SQL · NoSQL · MySQL Workbench · Firebase · MongoDB</sub>
+</p>
 
-I'm a Computer Science student at UNIFEOB. I build applications and study how to model the data behind them, from database design to reporting.
+<h3 align="center">Business Intelligence</h3>
+<p align="center">
+  <img width="56" height="56" alt="Power BI" title="Power BI" src="./technology-stack.svg#powerbi">
+  <br>
+  <sub>Power BI · Power Query · DAX</sub>
+</p>
 
 ## Featured Projects
 
-| **RVLABEL** | **OficinaOS** |
+| RVLABEL | OficinaOS |
 | :--- | :--- |
-| **UNIFEOB team project** | **Workshop management software** |
-| An e-commerce project for a clothing store in Jacutinga. The project covers a Flutter app, a React storefront, a MySQL database, and a six-page Power BI report. | A system for auto repair shops to manage customers, vehicles, estimates, and work orders. |
-| [Explore the technical case study](#rvlabel-case-study) | [Visit the website](https://oficinaosbr.cloud) |
-
-## Technical Stack
-
-**Programming** — Object-oriented programming and application logic.
-
-<img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&amp;logo=dart&amp;logoColor=white"> <img alt="OOP" src="https://img.shields.io/badge/OOP-37445D?style=flat-square">
-
-**Data modeling** — Conceptual, logical, and relational models. SQL and document databases.
-
-<img alt="SQL" src="https://img.shields.io/badge/SQL-344964?style=flat-square"> <img alt="NoSQL" src="https://img.shields.io/badge/NoSQL-344964?style=flat-square"> <img alt="MySQL Workbench" src="https://img.shields.io/badge/MySQL%20Workbench-005C83?style=flat-square&amp;logo=mysql&amp;logoColor=white"> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-A64413?style=flat-square&amp;logo=firebase&amp;logoColor=white"> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-176B48?style=flat-square&amp;logo=mongodb&amp;logoColor=white">
-
-**Business intelligence** — Data preparation, dimensional modeling, measures, and dashboards.
-
-<img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-79510A?style=flat-square"> <img alt="Power Query" src="https://img.shields.io/badge/Power%20Query-675013?style=flat-square"> <img alt="DAX" src="https://img.shields.io/badge/DAX-675013?style=flat-square">
-
-## RVLABEL case study
-
-The team built a digital storefront and a reporting workflow for a clothing retailer. Shoppers can browse products, add items to a cart, and continue checkout through WhatsApp. The application also records orders through a Node.js API, and the store can review sales and stock in Power BI.
-
-| Area | What we built |
-| :--- | :--- |
-| **Database design** | A relational model in MySQL Workbench for products, color and size variants, stock, orders, and order items. Inventory updates and order creation run in a single database transaction. |
-| **Dart and OOP** | A Flutter storefront and a Dart terminal demo. Product and cart classes encapsulate validation and apply different behavior to clothing and accessories. |
-| **Business intelligence** | A Power BI report fed by MySQL reporting views. The star schema models sales, inventory, and targets. DAX measures track revenue, average order value, and margins across six report pages. |
-
-**Report pages** · Overview, Sales, Inventory, Customers, Team Targets, and Products & Customers.
+| A team project for a clothing store in Jacutinga. We built a Flutter app and a React storefront backed by MySQL, then used Power BI to analyze sales and inventory. | Workshop management software for tracking customers, vehicles, estimates, and work orders. Owners can send estimates to customers for approval on their phones. [Visit OficinaOS](https://oficinaosbr.cloud) |
 
 <details>
-<summary>View the system architecture</summary>
+<summary><strong>Explore the RVLABEL case study</strong></summary>
+
+### From checkout to reporting
+
+Customers browse products, choose a color and size, and add items to their cart. They can continue checkout on WhatsApp. The Node.js API records orders in MySQL, and the reporting views feed Power BI.
+
+| Area | Implementation |
+| :--- | :--- |
+| **Data modeling** | We modeled products, variants, stock, orders, and order items in MySQL Workbench. A transaction keeps order creation and inventory updates together. |
+| **Dart and OOP** | The app and terminal demo use product and cart classes. Clothing and accessories implement different sizing rules. |
+| **Business intelligence** | A star schema connects sales, inventory, and targets to the report dimensions. DAX measures calculate revenue, average order value, and margins. |
+
+The six report pages cover overview, sales, inventory, customers, team targets, and product and customer analysis.
 
 ```mermaid
 flowchart LR
