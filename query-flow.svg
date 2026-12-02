@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="254" viewBox="0 0 440 254" role="img" aria-labelledby="title desc">
+<title id="title">A SQL query in motion</title>
+<desc id="desc">A query groups sales records by category. Data travels from a database to a three-bar result chart.</desc>
+<style>
+  text { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+  .line { stroke:#424049; stroke-width:1; fill:none }
+  .read { animation:read 7s ease-in-out infinite }
+  .pulse { opacity:0; animation:send 7s linear infinite }
+  .b { transform-box:fill-box;transform-origin:center bottom;animation:bars 7s ease-in-out infinite }
+  .b2 { animation-delay:.15s } .b3 { animation-delay:.3s }
+  .cursor { animation:blink 1.25s steps(1,end) infinite }
+  @keyframes read {0%,8%{opacity:0;transform:translateY(0)}13%,24%{opacity:1;transform:translateY(0)}31%,39%{opacity:1;transform:translateY(20px)}46%,53%{opacity:1;transform:translateY(40px)}58%,100%{opacity:0;transform:translateY(40px)}}
+  @keyframes send {0%,50%{opacity:0;transform:translateX(0)}53%{opacity:1;transform:translateX(0)}72%{opacity:1;transform:translateX(96px)}75%,100%{opacity:0;transform:translateX(96px)}}
+  @keyframes bars {0%,60%{transform:scaleY(.22)}76%,91%{transform:scaleY(1)}100%{transform:scaleY(.22)}}
+  @keyframes blink {0%,55%{opacity:1}56%,100%{opacity:0}}
+  @media(prefers-reduced-motion:reduce){.read,.pulse,.b,.cursor{animation:none}.read,.pulse{opacity:0}.b{transform:none}}
+</style>
+<rect x="1" y="1" width="438" height="252" rx="13" fill="#1d1b20" stroke="#454047"/>
+<path class="line" d="M1 44h438M17 147h406"/>
+<g fill="#716872"><circle cx="23" cy="23" r="3"/><circle cx="34" cy="23" r="3"/><circle cx="45" cy="23" r="3"/></g>
+<text x="424" y="28" text-anchor="end" font-size="14" fill="#c5bac9">sales.sql</text>
+<g stroke="#d9a355" stroke-width="3.5" stroke-linecap="round" class="read"><path d="M18 65v10"/></g>
+<g font-size="16" xml:space="preserve">
+  <text x="29" y="76" fill="#ece7ed"><tspan fill="#c9a4e0">SELECT</tspan> category, <tspan fill="#efd19c">COUNT</tspan>(*)</text>
+  <text x="29" y="96" fill="#ece7ed"><tspan fill="#c9a4e0">FROM</tspan> sales</text>
+  <text x="29" y="116" fill="#ece7ed"><tspan fill="#c9a4e0">GROUP BY</tspan> category;</text>
+</g>
+<path class="cursor" d="M205 119h9" fill="none" stroke="#d7ad71" stroke-width="2"/>
+<g transform="translate(44,163)" fill="#272329" stroke="#e2b26b" stroke-width="2.3">
+  <path d="M0 10v37c0 5 12 9 27 9s27-4 27-9V10"/>
+  <ellipse cx="27" cy="10" rx="27" ry="9"/>
+  <path d="M0 23c0 5 12 9 27 9s27-4 27-9M0 35c0 5 12 9 27 9s27-4 27-9" fill="none"/>
+</g>
+<g fill="none" stroke-linecap="round"><path d="M120 192h120" stroke="#5a525c" stroke-width="2" stroke-dasharray="3 7"/><path d="m234 187 6 5-6 5" stroke="#aa94b2" stroke-width="2"/></g>
+<g class="pulse" fill="#edc283"><circle cx="124" cy="192" r="4"/><circle cx="114" cy="192" r="2" opacity=".55"/></g>
+<g stroke="#39363e" stroke-width="1"><path d="M267 177h127M267 194h127M267 211h127"/></g>
+<g><rect class="b" x="279" y="187" width="23" height="31" rx="3" fill="#b49bc4"/><rect class="b b2" x="318" y="168" width="23" height="50" rx="3" fill="#e0b975"/><rect class="b b3" x="357" y="179" width="23" height="39" rx="3" fill="#c2a8d1"/></g>
+<path d="M267 219h127" stroke="#79717c"/>
+<g font-size="12" fill="#d0c8d0"><text x="71" y="239" text-anchor="middle">sales</text><text x="330" y="239" text-anchor="middle">by category</text></g>
+</svg>
