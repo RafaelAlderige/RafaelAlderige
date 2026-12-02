@@ -26,31 +26,31 @@ I study Computer Science at UNIFEOB. I like designing the classes that represent
 
 <h3 align="center">Programming</h3>
 <p align="center">
-  <img width="56" height="56" alt="Dart" title="Dart" src="./technology-stack.svg#dart">
+  <img width="56" height="56" alt="Dart" title="Dart" src="./technology-stack.svg?v=8da974d#dart">
   &ensp;
-  <img width="56" height="56" alt="Object-oriented programming" title="Object-oriented programming" src="./technology-stack.svg#oop">
+  <img width="56" height="56" alt="Object-oriented programming" title="Object-oriented programming" src="./technology-stack.svg?v=8da974d#oop">
   <br>
   <sub>Dart · Object-oriented programming</sub>
 </p>
 
 <h3 align="center">Data Modeling</h3>
 <p align="center">
-  <img width="56" height="56" alt="SQL" title="SQL" src="./technology-stack.svg#sql">
+  <img width="56" height="56" alt="SQL" title="SQL" src="./technology-stack.svg?v=8da974d#sql">
   &ensp;
-  <img width="56" height="56" alt="NoSQL" title="NoSQL" src="./technology-stack.svg#nosql">
+  <img width="56" height="56" alt="NoSQL" title="NoSQL" src="./technology-stack.svg?v=8da974d#nosql">
   &ensp;
-  <img width="56" height="56" alt="MySQL Workbench" title="MySQL Workbench" src="./technology-stack.svg#mysql">
+  <img width="56" height="56" alt="MySQL Workbench" title="MySQL Workbench" src="./technology-stack.svg?v=8da974d#mysql">
   &ensp;
-  <img width="56" height="56" alt="Firebase" title="Firebase" src="./technology-stack.svg#firebase">
+  <img width="56" height="56" alt="Firebase" title="Firebase" src="./technology-stack.svg?v=8da974d#firebase">
   &ensp;
-  <img width="56" height="56" alt="MongoDB" title="MongoDB" src="./technology-stack.svg#mongodb">
+  <img width="56" height="56" alt="MongoDB" title="MongoDB" src="./technology-stack.svg?v=8da974d#mongodb">
   <br>
   <sub>SQL · NoSQL · MySQL Workbench · Firebase · MongoDB</sub>
 </p>
 
 <h3 align="center">Business Intelligence</h3>
 <p align="center">
-  <img width="56" height="56" alt="Power BI" title="Power BI" src="./technology-stack.svg#powerbi">
+  <img width="56" height="56" alt="Power BI" title="Power BI" src="./technology-stack.svg?v=8da974d#powerbi">
   <br>
   <sub>Power BI · Power Query · DAX</sub>
 </p>
