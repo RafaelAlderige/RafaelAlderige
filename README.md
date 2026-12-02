@@ -61,3 +61,11 @@ flowchart LR
 ```
 
 </details>
+
+## Contact
+
+<p align="center">
+  <a href="mailto:rafaelalderige@gmail.com" title="rafaelalderige@gmail.com"><img height="28" alt="Gmail — rafaelalderige@gmail.com" src="https://img.shields.io/badge/Gmail-B64039?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+  &nbsp;
+  <a href="https://www.instagram.com/rafaelalderige/" title="@rafaelalderige"><img height="28" alt="Instagram — @rafaelalderige" src="https://img.shields.io/badge/Instagram-B82E65?style=for-the-badge&amp;logo=instagram&amp;logoColor=white"></a>
+</p>
