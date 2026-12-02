@@ -3,21 +3,15 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="49%" valign="middle">
 
 ### About Me
 
-I study Computer Science at UNIFEOB. I like designing the classes that represent a business and the database tables that connect them. In Power BI, I use that same data to understand how the business is doing.
+I'm a **Computer Science student** focused on building scalable, intelligent solutions that solve real-world problems.
 
 </td>
-<td width="50%" valign="top">
-
-### Currently Learning
-
-- Object-oriented programming in Dart
-- Relational and NoSQL data modeling
-- Business intelligence with Power BI
-
+<td width="51%" align="center" valign="middle">
+<img width="400" src="./query-flow.svg" alt="Animated SQL query that groups sales data by category and displays the result in a bar chart.">
 </td>
 </tr>
 </table>
@@ -25,34 +19,29 @@ I study Computer Science at UNIFEOB. I like designing the classes that represent
 ## Main Stack
 
 <h3 align="center">Programming</h3>
-<p align="center">
-  <img width="56" height="56" alt="Dart" title="Dart" src="./technology-stack.svg?v=8da974d#dart">
-  &ensp;
-  <img width="56" height="56" alt="Object-oriented programming" title="Object-oriented programming" src="./technology-stack.svg?v=8da974d#oop">
-  <br>
-  <sub>Dart · Object-oriented programming</sub>
-</p>
+<table align="center">
+<tr>
+<td align="center" valign="middle" width="145"><img width="56" height="56" alt="Dart" src="./technology-stack.svg?v=8da974d#dart"><br><strong>Dart</strong></td>
+<td align="center" valign="middle" width="145"><img width="56" height="56" alt="Object-oriented programming" src="./technology-stack.svg?v=8da974d#oop"><br><strong>OOP</strong></td>
+</tr>
+</table>
 
 <h3 align="center">Data Modeling</h3>
-<p align="center">
-  <img width="56" height="56" alt="SQL" title="SQL" src="./technology-stack.svg?v=8da974d#sql">
-  &ensp;
-  <img width="56" height="56" alt="NoSQL" title="NoSQL" src="./technology-stack.svg?v=8da974d#nosql">
-  &ensp;
-  <img width="56" height="56" alt="MySQL Workbench" title="MySQL Workbench" src="./technology-stack.svg?v=8da974d#mysql">
-  &ensp;
-  <img width="56" height="56" alt="Firebase" title="Firebase" src="./technology-stack.svg?v=8da974d#firebase">
-  &ensp;
-  <img width="56" height="56" alt="MongoDB" title="MongoDB" src="./technology-stack.svg?v=8da974d#mongodb">
-  <br>
-  <sub>SQL · NoSQL · MySQL Workbench · Firebase · MongoDB</sub>
-</p>
+<table align="center">
+<thead><tr>
+<th align="center" valign="middle"><img width="56" height="56" alt="SQL" src="./technology-stack.svg?v=8da974d#sql"><br><strong>SQL</strong></th>
+<th align="center" valign="middle" colspan="2"><img width="56" height="56" alt="NoSQL" src="./technology-stack.svg?v=8da974d#nosql"><br><strong>NoSQL</strong></th>
+</tr></thead>
+<tbody><tr>
+<td align="center" valign="middle" width="156"><img width="56" height="56" alt="MySQL Workbench" src="./technology-stack.svg?v=8da974d#mysql"><br><strong>MySQL Workbench</strong></td>
+<td align="center" valign="middle" width="125"><img width="56" height="56" alt="Firebase" src="./technology-stack.svg?v=8da974d#firebase"><br><strong>Firebase</strong></td>
+<td align="center" valign="middle" width="125"><img width="56" height="56" alt="MongoDB" src="./technology-stack.svg?v=8da974d#mongodb"><br><strong>MongoDB</strong></td>
+</tr></tbody>
+</table>
 
 <h3 align="center">Business Intelligence</h3>
 <p align="center">
-  <img width="56" height="56" alt="Power BI" title="Power BI" src="./technology-stack.svg?v=8da974d#powerbi">
-  <br>
-  <sub>Power BI · Power Query · DAX</sub>
+<img width="56" height="56" alt="Power BI" src="./technology-stack.svg?v=8da974d#powerbi"><br><strong>Power BI</strong><br><sub>Power Query · DAX</sub>
 </p>
 
 ## Featured Projects
