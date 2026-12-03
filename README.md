@@ -28,8 +28,6 @@ Right now I'm studying artificial intelligence:
 
 <img width="100%" src="./gamer-workspace.svg" alt="Animated gaming desk with Dart, SQL and DAX scrolling on three screens and rain falling outside the black-framed window.">
 
-<img width="100%" src="./ai-agent.svg" alt="Animation: an AI agent is asked to summarize the month's sales, calls an API, runs a SQL query and a language model, then types its answer.">
-
 </td>
     <td valign="top" width="48%" align="center">
 
