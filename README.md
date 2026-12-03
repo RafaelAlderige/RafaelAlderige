@@ -20,9 +20,12 @@ I'm a **Computer Science student** focused on building scalable, intelligent sol
 
 ### Currently Learning
 
-<img width="100%" src="./semester-status.svg" alt="Second semester of 2026 completed. Waiting for the next semester's subjects.">
+Right now I'm studying artificial intelligence:
 
-The semester is over and the new subjects haven't been released yet. Everything I've learned so far is in the stack below. This section gets updated as soon as the next semester starts.
+- Machine Learning & AI
+- AI & Automation Agents
+- Full-Stack Development
+- APIs & Integrations
 
 </td>
     <td valign="top" width="48%" align="center">
