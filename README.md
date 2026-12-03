@@ -1,9 +1,9 @@
 <img width="100%" src="./header-wave.svg" alt="Rafael Alderige, Computer Science student at UNIFEOB">
 
 <p align="center">
-  <a href="https://github.com/rafaelalderige-jpg"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=rafaelalderige-jpg&amp;label=Profile%20views&amp;color=6272a4&amp;style=for-the-badge"></a>
-  <a href="https://github.com/rafaelalderige-jpg?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/rafaelalderige-jpg?label=Followers&amp;style=for-the-badge&amp;color=6272a4&amp;labelColor=44475a"></a>
-  <a href="https://github.com/rafaelalderige-jpg?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-GitHub-44475a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/RafaelAlderige"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=RafaelAlderige&amp;label=Profile%20views&amp;color=6272a4&amp;style=for-the-badge"></a>
+  <a href="https://github.com/RafaelAlderige?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/RafaelAlderige?label=Followers&amp;style=for-the-badge&amp;color=6272a4&amp;labelColor=44475a"></a>
+  <a href="https://github.com/RafaelAlderige?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-GitHub-44475a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
 ---
@@ -31,7 +31,7 @@ Right now I'm studying artificial intelligence:
 </td>
     <td valign="top" width="48%" align="center">
 
-<img width="100%" src="./pipeline.svg" alt="Animation: a Dart Product class becomes rows in a MySQL products table, which feed a Power BI sales report with a revenue total and a bar chart.">
+<img width="100%" src="./gamer-workspace.svg" alt="Animated gaming desk with Dart, SQL and DAX scrolling on three screens and rain falling outside the black-framed window.">
 
 </td>
   </tr>
@@ -98,13 +98,13 @@ flowchart LR
 ## GitHub Activity
 
 <p align="center">
-  <img height="170" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=rafaelalderige-jpg&amp;background=282A36&amp;border=44475A&amp;stroke=44475A&amp;ring=50FA7B&amp;fire=FFB86C&amp;currStreakNum=F8F8F2&amp;sideNums=F8F8F2&amp;currStreakLabel=50FA7B&amp;sideLabels=8BE9FD&amp;dates=6272A4&amp;border_radius=12">
+  <img height="170" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=RafaelAlderige&amp;background=282A36&amp;border=44475A&amp;stroke=44475A&amp;ring=50FA7B&amp;fire=FFB86C&amp;currStreakNum=F8F8F2&amp;sideNums=F8F8F2&amp;currStreakLabel=50FA7B&amp;sideLabels=8BE9FD&amp;dates=6272A4&amp;border_radius=12">
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafaelalderige-jpg/rafaelalderige-jpg/output/pacman-contribution-graph-dark.svg">
-    <img alt="Pac-Man eating the contribution graph" src="https://raw.githubusercontent.com/rafaelalderige-jpg/rafaelalderige-jpg/output/pacman-contribution-graph.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RafaelAlderige/RafaelAlderige/output/pacman-contribution-graph-dark.svg">
+    <img alt="Pac-Man eating the contribution graph" src="https://raw.githubusercontent.com/RafaelAlderige/RafaelAlderige/output/pacman-contribution-graph.svg">
   </picture>
 </p>
 
