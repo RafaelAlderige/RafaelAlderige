@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-labelledby="title desc">
+  <title id="title">Rafael Alderige, Computer Science student at UNIFEOB</title>
+  <desc id="desc">A purple wave banner with the name Rafael Alderige and the subtitle Computer Science student at UNIFEOB.</desc>
+  <defs>
+    <linearGradient id="front" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0" spreadMethod="repeat">
+      <stop offset="0" stop-color="#1d1b20"/>
+      <stop offset=".5" stop-color="#352a3f"/>
+      <stop offset="1" stop-color="#1d1b20"/>
+    </linearGradient>
+    <path id="wave" d="M0 0V150Q125 132 250 150T500 150T750 150T1000 150T1250 150T1500 150T1750 150T2000 150V0Z"/>
+  </defs>
+  <style>
+    .w1{animation:drift 16s linear infinite}
+    .w2{animation:drift 11s linear infinite;animation-delay:-3s}
+    .w3{animation:drift 8s linear infinite}
+    .title{animation:rise 1.2s ease-out both}
+    .sub{animation:rise 1.2s ease-out .25s both}
+    @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-1000px)}}
+    @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+    @media(prefers-reduced-motion:reduce){.w1,.w2,.w3,.title,.sub{animation:none}}
+  </style>
+  <g class="w1"><use href="#wave" y="26" fill="#6b5578" fill-opacity=".45"/></g>
+  <g class="w2"><use href="#wave" y="14" fill="#4a3c57" fill-opacity=".8"/></g>
+  <g class="w3"><use href="#wave" fill="url(#front)"/></g>
+  <g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" text-anchor="middle">
+    <text class="title" x="500" y="84" font-size="54" font-weight="750" letter-spacing="-1.5" fill="#f0eaf1">Rafael Alderige</text>
+    <text class="sub" x="500" y="118" font-size="18" fill="#c9bccf">Computer Science student at UNIFEOB</text>
+  </g>
+</svg>
