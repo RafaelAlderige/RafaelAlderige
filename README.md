@@ -1,15 +1,41 @@
-<h1 align="center">Rafael Alderige</h1>
-<p align="center"><strong>Computer Science · UNIFEOB</strong></p>
+<p align="center">
+  <img width="100%" src="./header.svg" alt="Rafael Alderige, Computer Science student at UNIFEOB. Modeling a business in Dart classes, connecting it with MySQL tables, and reading the results in Power BI.">
+</p>
+
+<p align="center">
+  <a href="https://github.com/rafaelalderige-jpg"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=rafaelalderige-jpg&amp;label=Profile%20views&amp;color=9e8cac&amp;style=for-the-badge"></a>
+  <a href="https://github.com/rafaelalderige-jpg?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/rafaelalderige-jpg?label=Followers&amp;style=for-the-badge&amp;color=b38f4d&amp;labelColor=2b2630"></a>
+  <a href="https://github.com/rafaelalderige-jpg?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-GitHub-2b2630?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+</p>
+
+---
+
+<table>
+  <tr>
+    <td valign="top" width="52%">
 
 ### About Me
-
-<img align="right" width="46%" src="./query-flow.svg?v=ranked-revenue" alt="Animated SQL query that joins order items to products, calculates revenue, and ranks the top three categories.">
 
 I study Computer Science at UNIFEOB. I like designing the classes that represent a business and the database tables that connect them. In Power BI, I use that same data to understand how the business is doing.
 
 I'm a **Computer Science student** focused on building scalable, intelligent solutions that solve real-world problems.
 
-<br clear="all">
+### Currently Learning
+
+<img width="100%" src="./semester-status.svg" alt="Second semester of 2026 completed. Waiting for the next semester's subjects.">
+
+The semester is over and the new subjects haven't been released yet. Everything I've learned so far is in the stack below. This section gets updated as soon as the next semester starts.
+
+</td>
+    <td valign="top" width="48%" align="center">
+
+<img width="100%" src="./pipeline.svg" alt="Animation: a Dart Product class becomes rows in a MySQL products table, which feed a Power BI sales report with a revenue total and a bar chart.">
+
+</td>
+  </tr>
+</table>
+
+---
 
 ## Main Stack
 
@@ -28,6 +54,8 @@ I'm a **Computer Science student** focused on building scalable, intelligent sol
   <img width="408" src="./stack-rows.svg#business-intelligence" alt="Power BI">
   <br><sub>Power Query · DAX</sub>
 </p>
+
+---
 
 ## Featured Projects
 
@@ -62,6 +90,24 @@ flowchart LR
 
 </details>
 
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img height="170" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=rafaelalderige-jpg&amp;background=1D1B20&amp;border=3A343F&amp;stroke=3A343F&amp;ring=E9C483&amp;fire=E9C483&amp;currStreakNum=F0EAF1&amp;sideNums=F0EAF1&amp;currStreakLabel=E9C483&amp;sideLabels=A398A5&amp;dates=766E78&amp;border_radius=12">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafaelalderige-jpg/rafaelalderige-jpg/output/pacman-contribution-graph-dark.svg">
+    <img alt="Pac-Man eating the contribution graph" src="https://raw.githubusercontent.com/rafaelalderige-jpg/rafaelalderige-jpg/output/pacman-contribution-graph.svg">
+  </picture>
+</p>
+
+---
+
 ## Contact
 
 <p align="center">
@@ -69,3 +115,5 @@ flowchart LR
   &nbsp;
   <a href="https://www.instagram.com/rafaelalderige/" title="@rafaelalderige"><img height="28" alt="Instagram — @rafaelalderige" src="https://img.shields.io/badge/Instagram-B82E65?style=for-the-badge&amp;logo=instagram&amp;logoColor=white"></a>
 </p>
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;section=footer&amp;color=0:1d1b20,60:3a2f45,100:6b5578">
