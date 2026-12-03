@@ -1,5 +1,7 @@
+<img width="100%" src="./header-wave.svg" alt="Rafael Alderige, Computer Science student at UNIFEOB">
+
 <p align="center">
-  <img width="100%" src="./header.svg" alt="Rafael Alderige, Computer Science student at UNIFEOB. Modeling a business in Dart classes, connecting it with MySQL tables, and reading the results in Power BI.">
+  <img alt="Modeling a business in Dart classes, connecting it with MySQL tables, reading the results in Power BI" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;pause=1200&amp;color=B38F4D&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=modeling+a+business+in+Dart+classes;connecting+it+with+MySQL+tables;reading+the+results+in+Power+BI">
 </p>
 
 <p align="center">
