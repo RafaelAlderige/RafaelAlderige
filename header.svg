@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="title desc">
+  <title id="title">Rafael Alderige, Computer Science student at UNIFEOB</title>
+  <desc id="desc">A typing line rotates through three phrases: modeling a business in Dart classes, connecting it with MySQL tables, and reading the results in Power BI.</desc>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#bca3cb"/></pattern>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".5"/></linearGradient>
+    <mask id="m"><rect x="620" width="380" height="220" fill="url(#fade)"/></mask>
+    <clipPath id="frame"><rect width="1000" height="220" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .sans{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+    .slot{animation:slot 15s linear infinite}
+    .s2{animation-delay:-10s}.s3{animation-delay:-5s}
+    .c1{animation:t1 15s steps(35,end) infinite}
+    .c2{animation:t2 15s steps(31,end) infinite;animation-delay:-10s}
+    .c3{animation:t3 15s steps(31,end) infinite;animation-delay:-5s}
+    .caret{animation:blink 1s steps(1,end) infinite}
+    @keyframes slot{0%,32.9%{opacity:1}33%,100%{opacity:0}}
+    @keyframes t1{0%{transform:translateX(0)}14%,26%{transform:translateX(420px)}31%,100%{transform:translateX(0)}}
+    @keyframes t2{0%{transform:translateX(0)}14%,26%{transform:translateX(372px)}31%,100%{transform:translateX(0)}}
+    @keyframes t3{0%{transform:translateX(0)}14%,26%{transform:translateX(372px)}31%,100%{transform:translateX(0)}}
+    @keyframes blink{0%{opacity:1}50%{opacity:0}}
+    @media(prefers-reduced-motion:reduce){.slot,.c1,.c2,.c3,.caret{animation:none}.s2,.s3{opacity:0}.c1{transform:translateX(420px)}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="220" fill="#1d1b20"/>
+    <rect x="620" width="380" height="220" fill="url(#dots)" mask="url(#m)"/>
+    <g fill="none" stroke="#e9c483" stroke-width="2" stroke-linecap="round" opacity=".85">
+      <path d="M806 150h28v-24h28v-30h28v-22h28"/>
+      <circle cx="918" cy="74" r="4" fill="#e9c483"/>
+    </g>
+    <text class="sans" x="58" y="62" font-size="17" fill="#a398a5">Computer Science student at UNIFEOB</text>
+    <text class="sans" x="54" y="130" font-size="64" font-weight="750" letter-spacing="-2" fill="#f0eaf1">Rafael Alderige</text>
+    <text class="mono" x="58" y="178" font-size="20" fill="#e9c483">&gt;</text>
+    <g class="mono" font-size="20" fill="#f0eaf1">
+      <g class="slot s1">
+        <text x="84" y="178">modeling a business in Dart classes</text>
+        <g class="c1"><rect x="84" y="156" width="560" height="32" fill="#1d1b20"/><rect class="caret" x="85" y="160" width="10" height="23" fill="#d2a9e5"/></g>
+      </g>
+      <g class="slot s2">
+        <text x="84" y="178">connecting it with MySQL tables</text>
+        <g class="c2"><rect x="84" y="156" width="560" height="32" fill="#1d1b20"/><rect class="caret" x="85" y="160" width="10" height="23" fill="#d2a9e5"/></g>
+      </g>
+      <g class="slot s3">
+        <text x="84" y="178">reading the results in Power BI</text>
+        <g class="c3"><rect x="84" y="156" width="560" height="32" fill="#1d1b20"/><rect class="caret" x="85" y="160" width="10" height="23" fill="#d2a9e5"/></g>
+      </g>
+    </g>
+    <rect x=".5" y=".5" width="999" height="219" rx="15.5" fill="none" stroke="#3a343f"/>
+  </g>
+</svg>
