@@ -24,8 +24,9 @@ Right now I'm studying artificial intelligence:
 
 - Machine Learning & AI
 - AI & Automation Agents
-- Full-Stack Development
 - APIs & Integrations
+
+<img width="100%" src="./ai-learning.svg" alt="Animation: a small neural network runs forward passes while the training loss falls and the accuracy bar fills up to 96%.">
 
 </td>
     <td valign="top" width="48%" align="center">
