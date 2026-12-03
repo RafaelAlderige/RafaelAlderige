@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="330" viewBox="0 0 400 330" role="img" aria-labelledby="title desc">
+  <title id="title">Learning AI: a neural network in training</title>
+  <desc id="desc">A small neural network runs forward passes: signals travel from the input layer through two hidden layers to the output layer. Below it, the training loss curve falls and the accuracy bar fills up to 96 percent.</desc>
+  <style>
+    text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;fill:#6272a4;font-size:11px}
+    .sm{font-size:10px}
+    .ttl{fill:#f8f8f2;font-size:12px}
+    .edges line{stroke:#44475a;stroke-width:1}
+    .pl{stroke:#8be9fd;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:14 120;stroke-dashoffset:14;opacity:0;animation:pl 6s linear infinite}
+    .L1{animation-delay:1.2s} .L2{animation-delay:2.4s}
+    .nd{fill:#44475a;stroke:#6272a4;stroke-width:1.2;animation:nd 6s ease-out infinite}
+    .N1{animation-delay:1.2s} .N2{animation-delay:2.4s} .N3{animation-name:out;animation-delay:3.6s}
+    .loss{fill:none;stroke:#ff79c6;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;animation:draw 12s ease-out infinite}
+    .bar{fill:#50fa7b;transform-box:fill-box;transform-origin:left center;animation:bar 12s ease-out infinite}
+    .pct{fill:#50fa7b;animation:pct 12s linear infinite}
+    @keyframes pl{0%{opacity:1;stroke-dashoffset:14}20%{opacity:1;stroke-dashoffset:-106}20.01%,100%{opacity:0;stroke-dashoffset:-106}}
+    @keyframes nd{0%{fill:#bd93f9;stroke:#bd93f9}22%,100%{fill:#44475a;stroke:#6272a4}}
+    @keyframes out{0%{fill:#44475a;stroke:#6272a4}6%,30%{fill:#50fa7b;stroke:#50fa7b}45%,100%{fill:#44475a;stroke:#6272a4}}
+    @keyframes draw{0%{stroke-dashoffset:100}75%,100%{stroke-dashoffset:0}}
+    @keyframes bar{0%{transform:scaleX(0)}75%,100%{transform:scaleX(1)}}
+    @keyframes pct{0%,74%{opacity:0}78%,100%{opacity:1}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect x="0.5" y="0.5" width="399" height="329" rx="10" fill="#282a36" stroke="#44475a"/>
+  <text x="16" y="24" class="ttl">neural network</text>
+  <text x="384" y="24" text-anchor="end">model.train()</text>
+  <g class="edges">
+    <line x1="65" y1="85" x2="155" y2="65"/>
+    <line x1="65" y1="85" x2="155" y2="105"/>
+    <line x1="65" y1="85" x2="155" y2="145"/>
+    <line x1="65" y1="85" x2="155" y2="185"/>
+    <line x1="65" y1="125" x2="155" y2="65"/>
+    <line x1="65" y1="125" x2="155" y2="105"/>
+    <line x1="65" y1="125" x2="155" y2="145"/>
+    <line x1="65" y1="125" x2="155" y2="185"/>
+    <line x1="65" y1="165" x2="155" y2="65"/>
+    <line x1="65" y1="165" x2="155" y2="105"/>
+    <line x1="65" y1="165" x2="155" y2="145"/>
+    <line x1="65" y1="165" x2="155" y2="185"/>
+    <line x1="155" y1="65" x2="245" y2="65"/>
+    <line x1="155" y1="65" x2="245" y2="105"/>
+    <line x1="155" y1="65" x2="245" y2="145"/>
+    <line x1="155" y1="65" x2="245" y2="185"/>
+    <line x1="155" y1="105" x2="245" y2="65"/>
+    <line x1="155" y1="105" x2="245" y2="105"/>
+    <line x1="155" y1="105" x2="245" y2="145"/>
+    <line x1="155" y1="105" x2="245" y2="185"/>
+    <line x1="155" y1="145" x2="245" y2="65"/>
+    <line x1="155" y1="145" x2="245" y2="105"/>
+    <line x1="155" y1="145" x2="245" y2="145"/>
+    <line x1="155" y1="145" x2="245" y2="185"/>
+    <line x1="155" y1="185" x2="245" y2="65"/>
+    <line x1="155" y1="185" x2="245" y2="105"/>
+    <line x1="155" y1="185" x2="245" y2="145"/>
+    <line x1="155" y1="185" x2="245" y2="185"/>
+    <line x1="245" y1="65" x2="335" y2="100"/>
+    <line x1="245" y1="65" x2="335" y2="150"/>
+    <line x1="245" y1="105" x2="335" y2="100"/>
+    <line x1="245" y1="105" x2="335" y2="150"/>
+    <line x1="245" y1="145" x2="335" y2="100"/>
+    <line x1="245" y1="145" x2="335" y2="150"/>
+    <line x1="245" y1="185" x2="335" y2="100"/>
+    <line x1="245" y1="185" x2="335" y2="150"/>
+  </g>
+  <g>
+    <line class="pl L0" pathLength="100" x1="65" y1="85" x2="155" y2="65"/>
+    <line class="pl L0" pathLength="100" x1="65" y1="85" x2="155" y2="105"/>
+    <line class="pl L0" pathLength="100" x1="65" y1="85" x2="155" y2="145"/>
+    <line class="pl L0" pathLength="100" x1="65" y1="85" x2="155" y2="185"/>
+    <line class="pl L0" pathLength="100" x1="65" y1="125" x2="155" y2="65"/>
+    <line class="pl L0" pathLength="100" x1="65" y1="125" x2="155" y2="105"/>
+    <line class="pl L0" pathLength="100" x1="65" y1="125" x2="155" y2="145"/>
+    <line class="pl L0" pathLength="100" x1="65" y1="125" x2="155" y2="185"/>
+    <line class="pl L0" pathLength="100" x1="65" y1="165" x2="155" y2="65"/>
+    <line class="pl L0" pathLength="100" x1="65" y1="165" x2="155" y2="105"/>
+    <line class="pl L0" pathLength="100" x1="65" y1="165" x2="155" y2="145"/>
+    <line class="pl L0" pathLength="100" x1="65" y1="165" x2="155" y2="185"/>
+    <line class="pl L1" pathLength="100" x1="155" y1="65" x2="245" y2="65"/>
+    <line class="pl L1" pathLength="100" x1="155" y1="65" x2="245" y2="105"/>
+    <line class="pl L1" pathLength="100" x1="155" y1="65" x2="245" y2="145"/>
+    <line class="pl L1" pathLength="100" x1="155" y1="65" x2="245" y2="185"/>
+    <line class="pl L1" pathLength="100" x1="155" y1="105" x2="245" y2="65"/>
+    <line class="pl L1" pathLength="100" x1="155" y1="105" x2="245" y2="105"/>
+    <line class="pl L1" pathLength="100" x1="155" y1="105" x2="245" y2="145"/>
+    <line class="pl L1" pathLength="100" x1="155" y1="105" x2="245" y2="185"/>
+    <line class="pl L1" pathLength="100" x1="155" y1="145" x2="245" y2="65"/>
+    <line class="pl L1" pathLength="100" x1="155" y1="145" x2="245" y2="105"/>
+    <line class="pl L1" pathLength="100" x1="155" y1="145" x2="245" y2="145"/>
+    <line class="pl L1" pathLength="100" x1="155" y1="145" x2="245" y2="185"/>
+    <line class="pl L1" pathLength="100" x1="155" y1="185" x2="245" y2="65"/>
+    <line class="pl L1" pathLength="100" x1="155" y1="185" x2="245" y2="105"/>
+    <line class="pl L1" pathLength="100" x1="155" y1="185" x2="245" y2="145"/>
+    <line class="pl L1" pathLength="100" x1="155" y1="185" x2="245" y2="185"/>
+    <line class="pl L2" pathLength="100" x1="245" y1="65" x2="335" y2="100"/>
+    <line class="pl L2" pathLength="100" x1="245" y1="65" x2="335" y2="150"/>
+    <line class="pl L2" pathLength="100" x1="245" y1="105" x2="335" y2="100"/>
+    <line class="pl L2" pathLength="100" x1="245" y1="105" x2="335" y2="150"/>
+    <line class="pl L2" pathLength="100" x1="245" y1="145" x2="335" y2="100"/>
+    <line class="pl L2" pathLength="100" x1="245" y1="145" x2="335" y2="150"/>
+    <line class="pl L2" pathLength="100" x1="245" y1="185" x2="335" y2="100"/>
+    <line class="pl L2" pathLength="100" x1="245" y1="185" x2="335" y2="150"/>
+  </g>
+  <g>
+    <circle class="nd N0" cx="65" cy="85" r="9"/>
+    <circle class="nd N0" cx="65" cy="125" r="9"/>
+    <circle class="nd N0" cx="65" cy="165" r="9"/>
+    <circle class="nd N1" cx="155" cy="65" r="9"/>
+    <circle class="nd N1" cx="155" cy="105" r="9"/>
+    <circle class="nd N1" cx="155" cy="145" r="9"/>
+    <circle class="nd N1" cx="155" cy="185" r="9"/>
+    <circle class="nd N2" cx="245" cy="65" r="9"/>
+    <circle class="nd N2" cx="245" cy="105" r="9"/>
+    <circle class="nd N2" cx="245" cy="145" r="9"/>
+    <circle class="nd N2" cx="245" cy="185" r="9"/>
+    <circle class="nd N3" cx="335" cy="100" r="9"/>
+    <circle class="nd N3" cx="335" cy="150" r="9"/>
+  </g>
+    <text x="65" y="212" text-anchor="middle" class="sm">input</text>
+    <text x="155" y="212" text-anchor="middle" class="sm">hidden</text>
+    <text x="245" y="212" text-anchor="middle" class="sm">hidden</text>
+    <text x="335" y="212" text-anchor="middle" class="sm">output</text>
+  <line x1="16" y1="228" x2="384" y2="228" stroke="#44475a"/>
+  <text x="16" y="250">loss</text>
+  <rect x="16" y="258" width="170" height="56" rx="6" fill="#21222c" stroke="#44475a"/>
+  <path class="loss" pathLength="100" d="M26 266 C 46 268, 56 290, 76 296 S 120 304, 176 305"/>
+  <text x="214" y="250">accuracy</text>
+  <text x="384" y="250" text-anchor="end" class="pct">96%</text>
+  <rect x="214" y="278" width="170" height="14" rx="7" fill="#21222c" stroke="#44475a"/>
+  <rect class="bar" x="216" y="280" width="161" height="10" rx="5"/>
+</svg>
