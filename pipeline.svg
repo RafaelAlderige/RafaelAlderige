@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="580" viewBox="0 0 400 580" role="img" aria-labelledby="title desc">
+  <title id="title">From a Dart class to a Power BI report</title>
+  <desc id="desc">A Dart Product class highlights its fields one by one. The data travels into a MySQL products table, where three rows appear. It then travels into a Power BI sales report, where the revenue total appears and five bars grow.</desc>
+  <style>
+    text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+    .sans{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+    .hl{animation:hl 14s steps(1,end) infinite}
+    .hlfade{animation:hlfade 14s ease-in-out infinite}
+    .p1{animation:p1 14s linear infinite;opacity:0}
+    .p2{animation:p2 14s linear infinite;opacity:0}
+    .head{animation:head 14s ease-in-out infinite}
+    .row{animation:row 14s ease-out infinite both}
+    .r2{animation-delay:.84s}.r3{animation-delay:1.68s}
+    .kpi{animation:kpi 14s ease-out infinite}
+    .bar{transform-box:fill-box;transform-origin:center bottom;animation:bar 14s cubic-bezier(.2,.8,.2,1) infinite both}
+    .b2{animation-delay:.15s}.b3{animation-delay:.3s}.b4{animation-delay:.45s}.b5{animation-delay:.6s}
+    .glow{animation:glow 14s ease-in-out infinite}
+    @keyframes hl{0%{transform:translateY(0)}10%{transform:translateY(22px)}18%{transform:translateY(44px)}100%{transform:translateY(44px)}}
+    @keyframes hlfade{0%{opacity:0}2%,26%{opacity:1}30%,100%{opacity:0}}
+    @keyframes p1{0%,27%{opacity:0;transform:translateY(0)}28%{opacity:1;transform:translateY(0)}36%{opacity:1;transform:translateY(40px)}37%,100%{opacity:0;transform:translateY(40px)}}
+    @keyframes p2{0%,55%{opacity:0;transform:translateY(0)}56%{opacity:1;transform:translateY(0)}63%{opacity:1;transform:translateY(40px)}64%,100%{opacity:0;transform:translateY(40px)}}
+    @keyframes head{0%,35%{fill:#2b2630}38%,46%{fill:#4a3b22}52%,100%{fill:#2b2630}}
+    @keyframes row{0%,37%{opacity:0;transform:translateX(-8px)}41%,93%{opacity:1;transform:translateX(0)}97%,100%{opacity:0;transform:translateX(0)}}
+    @keyframes kpi{0%,63%{opacity:0;transform:translateY(6px)}67%,93%{opacity:1;transform:translateY(0)}97%,100%{opacity:0;transform:translateY(0)}}
+    @keyframes bar{0%,64%{transform:scaleY(0)}74%,93%{transform:scaleY(1)}98%,100%{transform:scaleY(0)}}
+    @keyframes glow{0%,72%{opacity:0}76%{opacity:.9}86%,100%{opacity:0}}
+    @media(prefers-reduced-motion:reduce){.hl,.hlfade,.p1,.p2,.head,.row,.kpi,.bar,.glow{animation:none}.hlfade,.p1,.p2,.glow{opacity:0}}
+  </style>
+
+  <rect x=".5" y=".5" width="399" height="579" rx="14" fill="#1d1b20" stroke="#3a343f"/>
+
+  <!-- Dart class -->
+  <text class="sans" x="24" y="34" font-size="13" fill="#a398a5">Dart class</text>
+  <text x="378" y="34" text-anchor="end" font-size="11" fill="#766e78">product.dart</text>
+  <rect x="20" y="44" width="360" height="130" rx="8" fill="#242027" stroke="#3a343f"/>
+  <g class="hlfade"><rect class="hl" x="28" y="80" width="344" height="21" rx="4" fill="#e9c483" fill-opacity=".14"/></g>
+  <g font-size="14" fill="#f0eaf1" xml:space="preserve">
+    <text x="38" y="72"><tspan fill="#d2a9e5">class</tspan> <tspan fill="#e9c483">Product</tspan> {</text>
+    <text x="38" y="95">  <tspan fill="#d2a9e5">final</tspan> <tspan fill="#8fd6c8">int</tspan> id;</text>
+    <text x="38" y="117">  <tspan fill="#d2a9e5">final</tspan> <tspan fill="#8fd6c8">String</tspan> name;</text>
+    <text x="38" y="139">  <tspan fill="#d2a9e5">final</tspan> <tspan fill="#8fd6c8">double</tspan> price;</text>
+    <text x="38" y="161">}</text>
+  </g>
+
+  <path d="M200 178v40" stroke="#5a5160" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+  <g class="p1" fill="#e9c483"><circle cx="200" cy="180" r="4.5"/><circle cx="200" cy="171" r="2" opacity=".5"/></g>
+
+  <!-- MySQL table -->
+  <text class="sans" x="24" y="236" font-size="13" fill="#a398a5">MySQL table</text>
+  <text x="378" y="236" text-anchor="end" font-size="11" fill="#766e78">products</text>
+  <rect x="20" y="246" width="360" height="122" rx="8" fill="#242027" stroke="#3a343f"/>
+  <path class="head" d="M28 246h344a8 8 0 0 1 8 8v20H20v-20a8 8 0 0 1 8-8z" fill="#2b2630"/>
+  <g font-size="13" fill="#e9c483">
+    <text x="38" y="265">id</text><text x="84" y="265">name</text><text x="362" y="265" text-anchor="end">price</text>
+  </g>
+  <path d="M20 300h360M20 326h360" stroke="#332e37"/>
+  <g font-size="13" fill="#f0eaf1">
+    <g class="row r1"><text x="38" y="292" fill="#a398a5">1</text><text x="84" y="292">Linen shirt</text><text x="362" y="292" text-anchor="end">89.90</text></g>
+    <g class="row r2"><text x="38" y="318" fill="#a398a5">2</text><text x="84" y="318">Denim jacket</text><text x="362" y="318" text-anchor="end">189.00</text></g>
+    <g class="row r3"><text x="38" y="344" fill="#a398a5">3</text><text x="84" y="344">Canvas tote</text><text x="362" y="344" text-anchor="end">49.90</text></g>
+  </g>
+
+  <path d="M200 372v40" stroke="#5a5160" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+  <g class="p2" fill="#e9c483"><circle cx="200" cy="374" r="4.5"/><circle cx="200" cy="365" r="2" opacity=".5"/></g>
+
+  <!-- Power BI report -->
+  <text class="sans" x="24" y="430" font-size="13" fill="#a398a5">Power BI report</text>
+  <text x="378" y="430" text-anchor="end" font-size="11" fill="#766e78">sales.pbix</text>
+  <rect x="20" y="440" width="360" height="124" rx="8" fill="#242027" stroke="#3a343f"/>
+  <g class="kpi">
+    <text class="sans" x="38" y="470" font-size="12" fill="#a398a5">Revenue</text>
+    <text class="sans" x="37" y="501" font-size="27" font-weight="700" fill="#f0eaf1">R$ 12.4k</text>
+    <text class="sans" x="38" y="524" font-size="12" fill="#8fd6c8">+18% vs last month</text>
+  </g>
+  <path d="M196 546h176" stroke="#5a5160"/>
+  <g>
+    <rect class="bar b1" x="204" y="506" width="22" height="40" rx="3" fill="#9e8cac"/>
+    <rect class="bar b2" x="238" y="488" width="22" height="58" rx="3" fill="#9e8cac"/>
+    <rect class="bar b3" x="272" y="512" width="22" height="34" rx="3" fill="#9e8cac"/>
+    <rect class="bar b4" x="306" y="474" width="22" height="72" rx="3" fill="#bca3cb"/>
+    <rect class="bar b5" x="340" y="460" width="22" height="86" rx="3" fill="#e9c483"/>
+  </g>
+  <circle class="glow" cx="351" cy="460" r="7" fill="none" stroke="#e9c483" stroke-width="2"/>
+</svg>
