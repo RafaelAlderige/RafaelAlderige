@@ -1,13 +1,9 @@
 <img width="100%" src="./header-wave.svg" alt="Rafael Alderige, Computer Science student at UNIFEOB">
 
 <p align="center">
-  <img alt="Modeling a business in Dart classes, connecting it with MySQL tables, reading the results in Power BI" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;pause=1200&amp;color=B38F4D&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=modeling+a+business+in+Dart+classes;connecting+it+with+MySQL+tables;reading+the+results+in+Power+BI">
-</p>
-
-<p align="center">
-  <a href="https://github.com/rafaelalderige-jpg"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=rafaelalderige-jpg&amp;label=Profile%20views&amp;color=9e8cac&amp;style=for-the-badge"></a>
-  <a href="https://github.com/rafaelalderige-jpg?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/rafaelalderige-jpg?label=Followers&amp;style=for-the-badge&amp;color=b38f4d&amp;labelColor=2b2630"></a>
-  <a href="https://github.com/rafaelalderige-jpg?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-GitHub-2b2630?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/rafaelalderige-jpg"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=rafaelalderige-jpg&amp;label=Profile%20views&amp;color=6272a4&amp;style=for-the-badge"></a>
+  <a href="https://github.com/rafaelalderige-jpg?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/rafaelalderige-jpg?label=Followers&amp;style=for-the-badge&amp;color=6272a4&amp;labelColor=44475a"></a>
+  <a href="https://github.com/rafaelalderige-jpg?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-GitHub-44475a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
 ---
@@ -98,7 +94,7 @@ flowchart LR
 ## GitHub Activity
 
 <p align="center">
-  <img height="170" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=rafaelalderige-jpg&amp;background=1D1B20&amp;border=3A343F&amp;stroke=3A343F&amp;ring=E9C483&amp;fire=E9C483&amp;currStreakNum=F0EAF1&amp;sideNums=F0EAF1&amp;currStreakLabel=E9C483&amp;sideLabels=A398A5&amp;dates=766E78&amp;border_radius=12">
+  <img height="170" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=rafaelalderige-jpg&amp;background=282A36&amp;border=44475A&amp;stroke=44475A&amp;ring=50FA7B&amp;fire=FFB86C&amp;currStreakNum=F8F8F2&amp;sideNums=F8F8F2&amp;currStreakLabel=50FA7B&amp;sideLabels=8BE9FD&amp;dates=6272A4&amp;border_radius=12">
 </p>
 
 <p align="center">
@@ -118,4 +114,4 @@ flowchart LR
   <a href="https://www.instagram.com/rafaelalderige/" title="@rafaelalderige"><img height="28" alt="Instagram — @rafaelalderige" src="https://img.shields.io/badge/Instagram-B82E65?style=for-the-badge&amp;logo=instagram&amp;logoColor=white"></a>
 </p>
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;section=footer&amp;color=0:1d1b20,60:3a2f45,100:6b5578">
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;section=footer&amp;color=0:21222c,60:282a36,100:44475a">
