@@ -1,4 +1,4 @@
-<img width="100%" src="./header-wave.svg" alt="Rafael Alderige, Computer Science student at UNIFEOB">
+<img width="100%" src="./.github/assets/header-wave.svg" alt="Rafael Alderige, Computer Science student at UNIFEOB">
 
 <p align="center">
   <a href="https://github.com/RafaelAlderige"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=RafaelAlderige&amp;label=Profile%20views&amp;color=6272a4&amp;style=for-the-badge"></a>
@@ -29,7 +29,7 @@ Right now I'm studying artificial intelligence:
 </td>
     <td valign="top" width="48%" align="center">
 
-<img width="100%" src="./pipeline.svg" alt="Animation: a Dart Product class becomes rows in a MySQL products table, which feed a Power BI sales report with a revenue total and a bar chart.">
+<img width="100%" src="./.github/assets/pipeline.svg" alt="Animation: a Dart Product class becomes rows in a MySQL products table, which feed a Power BI sales report with a revenue total and a bar chart.">
 
 </td>
   </tr>
@@ -41,17 +41,17 @@ Right now I'm studying artificial intelligence:
 
 <h3 align="center">Programming</h3>
 <p align="center">
-  <img width="408" src="./stack-rows.svg#programming" alt="Dart and OOP">
+  <img width="408" src="./.github/assets/stack-rows.svg#programming" alt="Dart and OOP">
 </p>
 
 <h3 align="center">Data Modeling</h3>
 <p align="center">
-  <img width="408" src="./stack-rows.svg#data-modeling" alt="MySQL Workbench, Firebase, and MongoDB">
+  <img width="408" src="./.github/assets/stack-rows.svg#data-modeling" alt="MySQL Workbench, Firebase, and MongoDB">
 </p>
 
 <h3 align="center">Business Intelligence</h3>
 <p align="center">
-  <img width="408" src="./stack-rows.svg#business-intelligence" alt="Power BI">
+  <img width="408" src="./.github/assets/stack-rows.svg#business-intelligence" alt="Power BI">
   <br><sub>Power Query · DAX</sub>
 </p>
 
