@@ -26,8 +26,6 @@ Right now I'm studying artificial intelligence:
 - AI & Automation Agents
 - APIs & Integrations
 
-<img width="100%" src="./gamer-workspace.svg" alt="Animated gaming desk with Dart, SQL and DAX scrolling on three screens and rain falling outside the black-framed window.">
-
 </td>
     <td valign="top" width="48%" align="center">
 
